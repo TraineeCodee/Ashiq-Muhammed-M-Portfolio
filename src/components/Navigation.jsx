@@ -59,13 +59,13 @@ const Navigation = () => {
           gap: 2rem;
           padding: 1rem 3rem;
           border-radius: 50px;
-          background: ${scrolled ? 'rgba(5, 5, 5, 0.85)' : 'rgba(255, 255, 255, 0.03)'};
+          background: ${scrolled ? 'rgba(7, 11, 20, 0.88)' : 'rgba(15, 23, 42, 0.45)'};
           backdrop-filter: blur(20px);
           -webkit-backdrop-filter: blur(20px);
           pointer-events: auto;
           transition: all 0.3s ease;
-          box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-          border: 1px solid rgba(0, 255, 255, 0.1);
+          box-shadow: 0 10px 30px rgba(2, 6, 23, 0.55);
+          border: 1px solid rgba(16, 185, 129, 0.18);
           align-items: center;
         }
 
@@ -77,7 +77,7 @@ const Navigation = () => {
           display: none;
           background: transparent;
           border: none;
-          color: #fff;
+          color: var(--text-primary);
           align-items: center;
           justify-content: center;
           padding: 0.25rem;
@@ -106,7 +106,7 @@ const Navigation = () => {
             gap: 0;
             padding: 0.75rem;
             border-radius: ${isOpen ? '20px' : '50%'};
-            background: ${scrolled || isOpen ? 'rgba(5, 5, 5, 0.85)' : 'rgba(255, 255, 255, 0.03)'};
+            background: ${scrolled || isOpen ? 'rgba(7, 11, 20, 0.9)' : 'rgba(15, 23, 42, 0.45)'};
             align-items: flex-end;
             overflow: hidden;
           }
@@ -148,7 +148,7 @@ const Navigation = () => {
               style={{
                 background: 'transparent',
                 border: 'none',
-                color: '#ffffff',
+                color: 'var(--text-primary)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -157,13 +157,13 @@ const Navigation = () => {
               }}
               aria-label="Toggle mute"
             >
-              {muted ? <VolumeX size={24} color="#FF00FF" /> : <Volume2 size={24} color="#00FFFF" />}
+              {muted ? <VolumeX size={24} color="#38BDF8" /> : <Volume2 size={24} color="#10B981" />}
             </button>
             <button
               className="hamburger-btn"
               onClick={() => setIsOpen(!isOpen)}
             >
-              {isOpen ? <X size={28} color="#00FFFF" /> : <Menu size={28} color="#00FFFF" />}
+              {isOpen ? <X size={28} color="#10B981" /> : <Menu size={28} color="#10B981" />}
             </button>
           </div>
 
@@ -173,7 +173,7 @@ const Navigation = () => {
                 key={link.name} 
                 href={link.href}
                 style={{
-                  color: '#ffffff',
+                  color: 'var(--text-primary)',
                   fontSize: '1.1rem',
                   fontWeight: 500,
                   position: 'relative',
@@ -181,11 +181,11 @@ const Navigation = () => {
                   whiteSpace: 'nowrap'
                 }}
                 onMouseEnter={(e) => {
-                  e.target.style.color = '#00FFFF';
-                  e.target.style.textShadow = '0 0 10px rgba(0,255,255,0.5)';
+                  e.target.style.color = '#10B981';
+                  e.target.style.textShadow = '0 0 10px rgba(16, 185, 129, 0.45)';
                 }}
                 onMouseLeave={(e) => {
-                  e.target.style.color = '#ffffff';
+                  e.target.style.color = '#F8FAFC';
                   e.target.style.textShadow = 'none';
                 }}
               >
@@ -197,7 +197,7 @@ const Navigation = () => {
               style={{
                 background: 'transparent',
                 border: 'none',
-                color: '#ffffff',
+                color: 'var(--text-primary)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -207,16 +207,16 @@ const Navigation = () => {
                 transition: 'all 0.3s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = '#00FFFF';
-                e.currentTarget.style.filter = 'drop-shadow(0 0 8px rgba(0,255,255,0.5))';
+                e.currentTarget.style.color = '#10B981';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 8px rgba(16, 185, 129, 0.45))';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#ffffff';
+                e.currentTarget.style.color = '#F8FAFC';
                 e.currentTarget.style.filter = 'none';
               }}
               aria-label="Toggle mute"
             >
-              {muted ? <VolumeX size={20} color="#FF00FF" /> : <Volume2 size={20} color="#00FFFF" />}
+              {muted ? <VolumeX size={20} color="#38BDF8" /> : <Volume2 size={20} color="#10B981" />}
             </button>
           </div>
 
@@ -234,7 +234,7 @@ const Navigation = () => {
                     href={link.href}
                     onClick={() => setIsOpen(false)}
                     style={{
-                      color: '#ffffff',
+                      color: 'var(--text-primary)',
                       fontSize: '1.1rem',
                       fontWeight: 500,
                       position: 'relative',
@@ -242,11 +242,11 @@ const Navigation = () => {
                       whiteSpace: 'nowrap'
                     }}
                     onMouseEnter={(e) => {
-                      e.target.style.color = '#00FFFF';
-                      e.target.style.textShadow = '0 0 10px rgba(0,255,255,0.5)';
+                      e.target.style.color = '#10B981';
+                      e.target.style.textShadow = '0 0 10px rgba(16, 185, 129, 0.45)';
                     }}
                     onMouseLeave={(e) => {
-                      e.target.style.color = '#ffffff';
+                      e.target.style.color = '#F8FAFC';
                       e.target.style.textShadow = 'none';
                     }}
                   >

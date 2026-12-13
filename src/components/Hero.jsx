@@ -183,38 +183,38 @@ const Hero = () => {
   const featureScale = useTransform(scrollYProgress, [0.75, 0.9, 1], [0.9, 1.1, 1.3]);
 
   return (
-    <section id="home" ref={containerRef} style={{ height: '250vh', position: 'relative', backgroundColor: '#000' }}>
+    <section id="home" ref={containerRef} style={{ height: '250vh', position: 'relative', backgroundColor: 'var(--bg-color)' }}>
       <div style={{ position: 'sticky', top: 0, height: '100vh', overflow: 'hidden' }}>
         {/* Canvas for the image sequence */}
-        <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block', filter: 'drop-shadow(0 0 12px rgba(0, 255, 255, 0.45))' }} />
+        <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block', filter: 'drop-shadow(0 0 14px rgba(16, 185, 129, 0.4))' }} />
         
         {/* Overlay Text Content */}
         <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', pointerEvents: 'none' }}>
           
           {/* Initial Title */}
           <motion.div style={{ position: 'absolute', opacity: titleOpacity, y: titleY, scale: titleScale, textAlign: 'center', width: '90%', maxWidth: '800px' }}>
-            <h1 style={{ fontSize: 'clamp(2.2rem, 6vw, 5.5rem)', fontWeight: 800, letterSpacing: '-2px', background: 'linear-gradient(to right, #ffffff, #a0a0a0)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', lineHeight: 1.1 }}>
+            <h1 style={{ fontSize: 'clamp(2.2rem, 6vw, 5.5rem)', fontWeight: 800, letterSpacing: '-2px', background: 'linear-gradient(to right, #F8FAFC, #94A3B8)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', lineHeight: 1.1 }}>
               Ashiq Muhammed M
             </h1>
-            <p style={{ color: '#a0a0a0', fontSize: 'clamp(0.95rem, 1.5vw, 1.4rem)', marginTop: '1.2rem', letterSpacing: '2px', textTransform: 'uppercase' }}>Scroll to experience</p>
+            <p style={{ color: 'var(--text-secondary)', fontSize: 'clamp(0.95rem, 1.5vw, 1.4rem)', marginTop: '1.2rem', letterSpacing: '2px', textTransform: 'uppercase' }}>Scroll to experience</p>
           </motion.div>
 
           {/* Mid Scroll Text */}
           <motion.div style={{ position: 'absolute', opacity: subtitleOpacity, scale: subtitleScale, y: subtitleY, textAlign: 'center', width: '90%', maxWidth: '800px' }}>
-            <h2 style={{ fontSize: 'clamp(2rem, 5vw, 4.5rem)', color: '#00FFFF', fontWeight: 700, textShadow: '0 0 30px rgba(0, 255, 255, 0.5)', lineHeight: 1.1 }}>
+            <h2 style={{ fontSize: 'clamp(2rem, 5vw, 4.5rem)', color: 'var(--accent-primary)', fontWeight: 700, textShadow: '0 0 30px rgba(var(--accent-primary-rgb), 0.45)', lineHeight: 1.1 }}>
               Unity Developer
             </h2>
-            <h2 style={{ fontSize: 'clamp(1.6rem, 4vw, 3.5rem)', color: '#ffffff', fontWeight: 400, marginTop: '0.5rem', lineHeight: 1.1 }}>
+            <h2 style={{ fontSize: 'clamp(1.6rem, 4vw, 3.5rem)', color: 'var(--text-primary)', fontWeight: 400, marginTop: '0.5rem', lineHeight: 1.1 }}>
               & Graphic Designer
             </h2>
           </motion.div>
 
           {/* End Scroll Text */}
           <motion.div style={{ position: 'absolute', opacity: featureOpacity, y: featureY, scale: featureScale, textAlign: 'center', width: '90%', maxWidth: '800px' }}>
-            <h2 style={{ fontSize: 'clamp(2.2rem, 5.5vw, 5rem)', color: '#FF00FF', fontWeight: 800, textShadow: '0 0 40px rgba(255, 0, 255, 0.5)', lineHeight: 1.1 }}>
+            <h2 style={{ fontSize: 'clamp(2.2rem, 5.5vw, 5rem)', color: 'var(--accent-secondary)', fontWeight: 800, textShadow: '0 0 40px rgba(var(--accent-secondary-rgb), 0.45)', lineHeight: 1.1 }}>
               The Vibe Coder
             </h2>
-            <p style={{ fontSize: 'clamp(1rem, 1.8vw, 1.6rem)', color: '#fff', marginTop: '1rem', fontWeight: 300, lineHeight: 1.4 }}>
+            <p style={{ fontSize: 'clamp(1rem, 1.8vw, 1.6rem)', color: 'var(--text-primary)', marginTop: '1rem', fontWeight: 300, lineHeight: 1.4 }}>
               Bridging logic with creative visual systems.
             </p>
           </motion.div>

@@ -38,7 +38,7 @@ const FAQItem = ({ faq, index }) => {
         marginBottom: '1rem',
         borderRadius: '16px',
         overflow: 'hidden',
-        border: `1px solid ${isOpen ? 'rgba(0, 255, 255, 0.3)' : 'rgba(255, 255, 255, 0.05)'}`,
+        border: `1px solid ${isOpen ? 'rgba(16, 185, 129, 0.38)' : 'var(--glass-border)'}`,
         transition: 'border-color 0.3s ease'
       }}
     >
@@ -52,7 +52,7 @@ const FAQItem = ({ faq, index }) => {
           alignItems: 'center',
           background: 'transparent',
           border: 'none',
-          color: '#ffffff',
+          color: 'var(--text-primary)',
           fontSize: '1.2rem',
           fontWeight: 500,
           textAlign: 'left',
@@ -62,7 +62,7 @@ const FAQItem = ({ faq, index }) => {
         <span>{faq.question}</span>
         <motion.span 
           animate={{ rotate: isOpen ? 45 : 0 }}
-          style={{ fontSize: '1.5rem', color: isOpen ? '#FF00FF' : '#00FFFF' }}
+          style={{ fontSize: '1.5rem', color: isOpen ? '#38BDF8' : '#10B981' }}
         >
           +
         </motion.span>
@@ -78,7 +78,7 @@ const FAQItem = ({ faq, index }) => {
           >
             <div style={{ 
               padding: '0 2rem 2rem 2rem', 
-              color: '#a0a0a0', 
+              color: 'var(--text-secondary)', 
               fontSize: '1.1rem',
               lineHeight: 1.6
             }}>
@@ -110,9 +110,9 @@ const FAQ = () => {
         transition={{ duration: 0.8 }}
         style={{ textAlign: 'center', marginBottom: '4rem' }}
       >
-        <h2 style={{ fontSize: '3rem', color: '#ffffff', letterSpacing: '-1px' }}>Questions, Answers</h2>
-        <p style={{ fontSize: '1.2rem', color: '#a0a0a0', marginTop: '1rem' }}>Get quick answers to your most pressing questions.</p>
-        <div style={{ width: '60px', height: '3px', background: 'linear-gradient(to right, #00FFFF, #FF00FF)', margin: '1.5rem auto 0' }}></div>
+        <h2 style={{ fontSize: '3rem', color: 'var(--text-primary)', letterSpacing: '-1px' }}>Questions, Answers</h2>
+        <p style={{ fontSize: '1.2rem', color: 'var(--text-secondary)', marginTop: '1rem' }}>Get quick answers to your most pressing questions.</p>
+        <div style={{ width: '60px', height: '3px', background: 'linear-gradient(to right, var(--accent-primary), var(--accent-secondary))', margin: '1.5rem auto 0' }}></div>
       </motion.div>
 
       <div style={{ maxWidth: '800px', width: '100%' }}>

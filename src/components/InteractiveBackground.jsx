@@ -129,7 +129,7 @@ const InteractiveBackground = () => {
         // Draw particle
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(0, 255, 255, ${p.baseOpacity})`;
+        ctx.fillStyle = `rgba(16, 185, 129, ${p.baseOpacity})`;
         ctx.fill();
 
         // Check distance to other particles and draw link meshes
@@ -140,11 +140,11 @@ const InteractiveBackground = () => {
           const dist = Math.hypot(dx, dy);
 
           if (dist < connectionDist) {
-            const alpha = (1 - dist / connectionDist) * 0.09;
+            const alpha = (1 - dist / connectionDist) * 0.1;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(p2.x, p2.y);
-            ctx.strokeStyle = `rgba(0, 255, 255, ${alpha})`;
+            ctx.strokeStyle = `rgba(16, 185, 129, ${alpha})`;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }
@@ -157,11 +157,11 @@ const InteractiveBackground = () => {
           const dist = Math.hypot(dx, dy);
 
           if (dist < attractionDist - 20) {
-            const alpha = (1 - dist / (attractionDist - 20)) * 0.12;
+            const alpha = (1 - dist / (attractionDist - 20)) * 0.14;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(pointer.x, pointer.y);
-            ctx.strokeStyle = `rgba(255, 0, 255, ${alpha})`;
+            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
@@ -184,16 +184,16 @@ const InteractiveBackground = () => {
       {/* 1. Cyber-net Interactive Constellation Canvas */}
       <canvas ref={canvasRef} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none', zIndex: 2 }} />
 
-      {/* 2. Cyan Ambient Glow Blob (cursor tracker) */}
+      {/* 2. Emerald Ambient Glow Blob (cursor tracker) */}
       <motion.div
         style={{
           position: 'absolute',
           width: isMobile ? '350px' : '550px',
           height: isMobile ? '350px' : '550px',
-          backgroundColor: 'var(--cyan)',
+          backgroundColor: 'var(--accent-primary)',
           borderRadius: '50%',
           filter: 'blur(130px)',
-          opacity: 0.12,
+          opacity: 0.11,
           x: springX1,
           y: springY1,
           translateX: '-50%',
@@ -202,16 +202,16 @@ const InteractiveBackground = () => {
         }}
       />
       
-      {/* 3. Magenta Ambient Glow Blob (delayed cursor tracker) */}
+      {/* 3. Azure Ambient Glow Blob (delayed cursor tracker) */}
       <motion.div
         style={{
           position: 'absolute',
           width: isMobile ? '400px' : '650px',
           height: isMobile ? '400px' : '650px',
-          backgroundColor: 'var(--magenta)',
+          backgroundColor: 'var(--accent-secondary)',
           borderRadius: '50%',
           filter: 'blur(150px)',
-          opacity: 0.1,
+          opacity: 0.09,
           x: springX2,
           y: springY2,
           translateX: '-40%',
@@ -228,10 +228,10 @@ const InteractiveBackground = () => {
           right: '-10%',
           width: '45vw',
           height: '45vw',
-          backgroundColor: 'var(--magenta)',
+          backgroundColor: 'var(--accent-secondary)',
           borderRadius: '50%',
           filter: 'blur(150px)',
-          opacity: 0.08,
+          opacity: 0.07,
           animation: 'moveBlobs 22s infinite alternate ease-in-out',
           zIndex: 0
         }}

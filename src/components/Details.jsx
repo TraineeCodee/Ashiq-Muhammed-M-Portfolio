@@ -140,10 +140,10 @@ const Details = () => {
               <div style={{
                 position: 'absolute',
                 inset: '-5px',
-                background: 'linear-gradient(45deg, #00FFFF, #FF00FF)',
+                background: 'linear-gradient(45deg, var(--accent-primary), var(--accent-secondary))',
                 borderRadius: '28px',
                 filter: 'blur(20px)',
-                opacity: 0.5,
+                opacity: 0.45,
                 transform: 'translateZ(-20px)'
               }} />
               
@@ -194,7 +194,7 @@ const Details = () => {
                 style={{
                   position: 'absolute',
                   inset: '-5px',
-                  background: 'linear-gradient(45deg, #FF00FF, #00FFFF)',
+                  background: 'linear-gradient(45deg, var(--accent-secondary), var(--accent-primary))',
                   borderRadius: '28px',
                   filter: 'blur(20px)',
                   transform: 'translateZ(-20px)'
@@ -209,9 +209,9 @@ const Details = () => {
                 display: 'flex',
                 flexDirection: 'column',
                 justifyContent: 'space-between',
-                border: '1px solid rgba(0, 255, 255, 0.25)',
-                boxShadow: '0 0 25px rgba(0, 255, 255, 0.1)',
-                color: '#fff',
+                border: '1px solid rgba(var(--accent-primary-rgb), 0.28)',
+                boxShadow: '0 0 25px rgba(var(--accent-primary-rgb), 0.1)',
+                color: 'var(--text-primary)',
                 fontFamily: 'Space Grotesk',
                 overflow: 'hidden',
                 position: 'relative'
@@ -231,25 +231,25 @@ const Details = () => {
                 />
 
                 {/* Card Title */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '0.6rem', zIndex: 2 }}>
-                  <span style={{ fontSize: '0.78rem', color: '#00FFFF', letterSpacing: '2px', fontWeight: 700, textTransform: 'uppercase' }}>Character Sheet</span>
-                  <span style={{ fontSize: '0.8rem', color: '#FF00FF', fontWeight: 700, border: '1px solid rgba(255,0,255,0.3)', padding: '2px 8px', borderRadius: '4px', background: 'rgba(255,0,255,0.05)' }}>LVL {lvl}</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--glass-border)', paddingBottom: '0.6rem', zIndex: 2 }}>
+                  <span style={{ fontSize: '0.78rem', color: 'var(--accent-primary)', letterSpacing: '2px', fontWeight: 700, textTransform: 'uppercase' }}>Character Sheet</span>
+                  <span style={{ fontSize: '0.8rem', color: 'var(--accent-secondary)', fontWeight: 700, border: '1px solid rgba(var(--accent-secondary-rgb), 0.35)', padding: '2px 8px', borderRadius: '4px', background: 'rgba(var(--accent-secondary-rgb), 0.08)' }}>LVL {lvl}</span>
                 </div>
 
                 {/* Name & Class */}
                 <div style={{ marginTop: '0.5rem', zIndex: 2 }}>
                   <h4 style={{ fontSize: '1.3rem', fontWeight: 800, margin: 0, letterSpacing: '-0.5px' }}>Ashiq Muhammed M</h4>
-                  <span style={{ fontSize: '0.78rem', color: '#a0a0a0' }}>Unity Specialist / UI Knight</span>
+                  <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>Unity Specialist / UI Knight</span>
                 </div>
 
                 {/* Overall Skill Bar */}
                 <div style={{ margin: '0.4rem 0', zIndex: 2 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', marginBottom: '0.15rem' }}>
-                    <span style={{ color: '#FFD700', fontWeight: 700 }}>Overall Mastery (OVL)</span>
-                    <span style={{ color: '#FFD700', fontWeight: 700 }}>87%</span>
+                    <span style={{ color: 'var(--accent-gold)', fontWeight: 700 }}>Overall Mastery (OVL)</span>
+                    <span style={{ color: 'var(--accent-gold)', fontWeight: 700 }}>87%</span>
                   </div>
-                  <div style={{ width: '100%', height: '5px', background: 'rgba(255,215,0,0.1)', borderRadius: '3px', overflow: 'hidden', border: '1px solid rgba(255,215,0,0.15)' }}>
-                    <div style={{ width: '87%', height: '100%', background: 'linear-gradient(to right, #FFD700, #FFA500)' }} />
+                  <div style={{ width: '100%', height: '5px', background: 'rgba(var(--accent-gold-rgb), 0.12)', borderRadius: '3px', overflow: 'hidden', border: '1px solid rgba(var(--accent-gold-rgb), 0.2)' }}>
+                    <div style={{ width: '87%', height: '100%', background: 'linear-gradient(to right, #FBBF24, #F59E0B)' }} />
                   </div>
                 </div>
 
@@ -264,95 +264,95 @@ const Details = () => {
                   {/* Skill 1 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>🎮 Game Dev</span>
-                      <span style={{ color: '#00FFFF', fontWeight: 700 }}>88%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>🎮 Game Dev</span>
+                      <span style={{ color: 'var(--accent-primary)', fontWeight: 700 }}>88%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #00FFFF, #FF00FF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #10B981, #38BDF8)' }} />
                     </div>
                   </div>
                   {/* Skill 2 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>🎨 UI/UX Design</span>
-                      <span style={{ color: '#FF00FF', fontWeight: 700 }}>88%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>🎨 UI/UX Design</span>
+                      <span style={{ color: 'var(--accent-secondary)', fontWeight: 700 }}>88%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #FF00FF, #00FFFF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #38BDF8, #10B981)' }} />
                     </div>
                   </div>
                   {/* Skill 3 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>⚙️ Tech Art</span>
-                      <span style={{ color: '#00FFFF', fontWeight: 700 }}>86%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>⚙️ Tech Art</span>
+                      <span style={{ color: 'var(--accent-primary)', fontWeight: 700 }}>86%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '86%', height: '100%', background: 'linear-gradient(to right, #00FFFF, #FF00FF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '86%', height: '100%', background: 'linear-gradient(to right, #10B981, #38BDF8)' }} />
                     </div>
                   </div>
                   {/* Skill 4 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>💻 Programming</span>
-                      <span style={{ color: '#FF00FF', fontWeight: 700 }}>80%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>💻 Programming</span>
+                      <span style={{ color: 'var(--accent-secondary)', fontWeight: 700 }}>80%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '80%', height: '100%', background: 'linear-gradient(to right, #FF00FF, #00FFFF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '80%', height: '100%', background: 'linear-gradient(to right, #38BDF8, #10B981)' }} />
                     </div>
                   </div>
                   {/* Skill 5 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>🧩 Prob Solving</span>
-                      <span style={{ color: '#00FFFF', fontWeight: 700 }}>84%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>🧩 Prob Solving</span>
+                      <span style={{ color: 'var(--accent-primary)', fontWeight: 700 }}>84%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '84%', height: '100%', background: 'linear-gradient(to right, #00FFFF, #FF00FF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '84%', height: '100%', background: 'linear-gradient(to right, #10B981, #38BDF8)' }} />
                     </div>
                   </div>
                   {/* Skill 6 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>🤝 Teamwork</span>
-                      <span style={{ color: '#FF00FF', fontWeight: 700 }}>94%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>🤝 Teamwork</span>
+                      <span style={{ color: 'var(--accent-secondary)', fontWeight: 700 }}>94%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '94%', height: '100%', background: 'linear-gradient(to right, #FF00FF, #00FFFF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '94%', height: '100%', background: 'linear-gradient(to right, #38BDF8, #10B981)' }} />
                     </div>
                   </div>
                   {/* Skill 7 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>🚀 Leadership</span>
-                      <span style={{ color: '#00FFFF', fontWeight: 700 }}>88%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>🚀 Leadership</span>
+                      <span style={{ color: 'var(--accent-primary)', fontWeight: 700 }}>88%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #00FFFF, #FF00FF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '88%', height: '100%', background: 'linear-gradient(to right, #10B981, #38BDF8)' }} />
                     </div>
                   </div>
                   {/* Skill 8 */}
                   <div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.7rem', marginBottom: '0.1rem' }}>
-                      <span style={{ color: '#dfdfdf' }}>📢 Communication</span>
-                      <span style={{ color: '#FF00FF', fontWeight: 700 }}>90%</span>
+                      <span style={{ color: 'var(--text-muted)' }}>📢 Communication</span>
+                      <span style={{ color: 'var(--accent-secondary)', fontWeight: 700 }}>90%</span>
                     </div>
-                    <div style={{ width: '100%', height: '4px', background: 'rgba(255,255,255,0.05)', borderRadius: '2px', overflow: 'hidden' }}>
-                      <div style={{ width: '90%', height: '100%', background: 'linear-gradient(to right, #FF00FF, #00FFFF)' }} />
+                    <div style={{ width: '100%', height: '4px', background: 'rgba(148, 163, 184, 0.12)', borderRadius: '2px', overflow: 'hidden' }}>
+                      <div style={{ width: '90%', height: '100%', background: 'linear-gradient(to right, #38BDF8, #10B981)' }} />
                     </div>
                   </div>
                 </div>
 
                 {/* Real-time Player Quest Stats */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', color: '#a0a0a0', background: 'rgba(255,255,255,0.02)', padding: '0.45rem 0.8rem', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.05)', zIndex: 2 }}>
-                  <span>YOUR XP: <strong style={{ color: '#00FFFF' }}>{xp}/{maxXp}</strong></span>
-                  <span>SCORE: <strong style={{ color: '#FF00FF' }}>{score} PTS</strong></span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', color: 'var(--text-secondary)', background: 'rgba(148, 163, 184, 0.05)', padding: '0.45rem 0.8rem', borderRadius: '8px', border: '1px solid var(--glass-border)', zIndex: 2 }}>
+                  <span>YOUR XP: <strong style={{ color: 'var(--accent-primary)' }}>{xp}/{maxXp}</strong></span>
+                  <span>SCORE: <strong style={{ color: 'var(--accent-secondary)' }}>{score} PTS</strong></span>
                 </div>
 
                 {/* Rating Card Footer */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'rgba(255,255,255,0.02)', padding: '0.5rem 0.8rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.05)', zIndex: 2 }}>
-                  <span style={{ fontSize: '0.75rem', color: '#a0a0a0' }}>Quest Rating:</span>
-                  <span style={{ fontSize: '0.88rem', color: '#FFD700', fontWeight: 800, letterSpacing: '1px', textShadow: '0 0 5px rgba(255,215,0,0.3)' }}>OVERALL 87%</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'rgba(148, 163, 184, 0.05)', padding: '0.5rem 0.8rem', borderRadius: '12px', border: '1px solid var(--glass-border)', zIndex: 2 }}>
+                  <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Quest Rating:</span>
+                  <span style={{ fontSize: '0.88rem', color: 'var(--accent-gold)', fontWeight: 800, letterSpacing: '1px', textShadow: '0 0 5px rgba(var(--accent-gold-rgb), 0.3)' }}>OVERALL 87%</span>
                 </div>
               </div>
             </div>
@@ -362,10 +362,10 @@ const Details = () => {
           <button
             onClick={() => setIsFlipped(!isFlipped)}
             style={{
-              background: 'rgba(0, 255, 255, 0.08)',
-              border: '1px solid rgba(0, 255, 255, 0.25)',
+              background: 'rgba(var(--accent-primary-rgb), 0.1)',
+              border: '1px solid rgba(var(--accent-primary-rgb), 0.3)',
               borderRadius: '30px',
-              color: '#00FFFF',
+              color: 'var(--accent-primary)',
               padding: '0.5rem 1.5rem',
               fontSize: '0.82rem',
               fontWeight: 700,
@@ -374,17 +374,17 @@ const Details = () => {
               textTransform: 'uppercase',
               cursor: 'none',
               transition: 'all 0.2s',
-              boxShadow: '0 4px 15px rgba(0,0,0,0.3)'
+              boxShadow: '0 4px 15px rgba(2, 6, 23, 0.35)'
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = '#00FFFF';
-              e.currentTarget.style.background = 'rgba(0, 255, 255, 0.12)';
-              e.currentTarget.style.boxShadow = '0 0 10px rgba(0, 255, 255, 0.2)';
+              e.currentTarget.style.borderColor = '#10B981';
+              e.currentTarget.style.background = 'rgba(16, 185, 129, 0.16)';
+              e.currentTarget.style.boxShadow = '0 0 12px rgba(16, 185, 129, 0.25)';
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = 'rgba(0, 255, 255, 0.25)';
-              e.currentTarget.style.background = 'rgba(0, 255, 255, 0.08)';
-              e.currentTarget.style.boxShadow = '0 4px 15px rgba(0,0,0,0.3)';
+              e.currentTarget.style.borderColor = 'rgba(16, 185, 129, 0.3)';
+              e.currentTarget.style.background = 'rgba(16, 185, 129, 0.1)';
+              e.currentTarget.style.boxShadow = '0 4px 15px rgba(2, 6, 23, 0.35)';
             }}
           >
             {isFlipped ? 'View Portrait 👤' : 'View Stats Card 📊'}
@@ -406,33 +406,33 @@ const Details = () => {
           }}
         >
           <motion.div variants={itemVariants} style={{ display: 'flex', gap: isMobile ? '1.2rem' : '2rem', alignItems: 'flex-start' }}>
-            <svg xmlns="http://www.w3.org/2000/svg" width={isMobile ? 32 : 40} height={isMobile ? 32 : 40} viewBox="0 0 24 24" fill="none" stroke="#00FFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+            <svg xmlns="http://www.w3.org/2000/svg" width={isMobile ? 32 : 40} height={isMobile ? 32 : 40} viewBox="0 0 24 24" fill="none" stroke="#10B981" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
               <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
               <circle cx="12" cy="7" r="4"></circle>
             </svg>
             <div>
               <h3 style={{ fontSize: isMobile ? '1.5rem' : '2rem', marginBottom: '0.5rem' }}>About Me</h3>
-              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: '#a0a0a0', lineHeight: 1.6 }}>
+              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
                 I am a Unity developer and UI/UX designer focused on building interactive experiences and game systems. I enjoy creating intuitive interfaces, smooth user flows, and visually engaging designs that combine creativity with performance.
               </p>
             </div>
           </motion.div>
 
           <motion.div variants={itemVariants} style={{ display: 'flex', gap: isMobile ? '1.2rem' : '2rem', alignItems: 'flex-start' }}>
-            <MapPin size={isMobile ? 32 : 40} color="#FF00FF" style={{ flexShrink: 0 }} />
+            <MapPin size={isMobile ? 32 : 40} color="#38BDF8" style={{ flexShrink: 0 }} />
             <div>
               <h3 style={{ fontSize: isMobile ? '1.5rem' : '2rem', marginBottom: '0.5rem' }}>Location</h3>
-              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: '#a0a0a0', lineHeight: 1.6 }}>
+              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
                 Based in Kerala, India. Working globally on high-impact interactive systems.
               </p>
             </div>
           </motion.div>
 
           <motion.div variants={itemVariants} style={{ display: 'flex', gap: isMobile ? '1.2rem' : '2rem', alignItems: 'flex-start' }}>
-            <Target size={isMobile ? 32 : 40} color="#00FFFF" style={{ flexShrink: 0 }} />
+            <Target size={isMobile ? 32 : 40} color="#10B981" style={{ flexShrink: 0 }} />
             <div>
               <h3 style={{ fontSize: isMobile ? '1.5rem' : '2rem', marginBottom: '0.5rem' }}>Focus</h3>
-              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: '#a0a0a0', lineHeight: 1.6 }}>
+              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
                 Bridging complex technical backend logic with highly creative, fluid visual systems. 
                 The intersection where hardcore programming meets beautiful aesthetics.
               </p>
@@ -440,10 +440,10 @@ const Details = () => {
           </motion.div>
 
           <motion.div variants={itemVariants} style={{ display: 'flex', gap: isMobile ? '1.2rem' : '2rem', alignItems: 'flex-start' }}>
-            <Zap size={isMobile ? 32 : 40} color="#FF00FF" style={{ flexShrink: 0 }} />
+            <Zap size={isMobile ? 32 : 40} color="#38BDF8" style={{ flexShrink: 0 }} />
             <div>
               <h3 style={{ fontSize: isMobile ? '1.5rem' : '2rem', marginBottom: '0.5rem' }}>Philosophy</h3>
-              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: '#a0a0a0', lineHeight: 1.6 }}>
+              <p style={{ fontSize: isMobile ? '1.05rem' : '1.2rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
                 Life isn't about being perfect. It's about iteration: "Build, Reflect, Improve."
               </p>
             </div>

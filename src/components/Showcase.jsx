@@ -26,7 +26,7 @@ const Showcase = () => {
         style={{ textAlign: 'center', marginBottom: '4rem' }}
       >
         <h2 className="showcase-title">Project Showcase</h2>
-        <div style={{ width: '60px', height: '3px', background: 'linear-gradient(to right, #00FFFF, #FF00FF)', margin: '1.5rem auto 0' }}></div>
+        <div style={{ width: '60px', height: '3px', background: 'linear-gradient(to right, var(--accent-primary), var(--accent-secondary))', margin: '1.5rem auto 0' }}></div>
       </motion.div>
 
       <motion.div 
@@ -44,7 +44,7 @@ const Showcase = () => {
           variants={itemVariants} 
           className="glass showcase-card"
         >
-          <Gamepad2 color="#00FFFF" />
+          <Gamepad2 color="#10B981" />
           <h3>Game Dev Portfolio</h3>
           <p>
             A collection of physics-based mechanics, level designs, and interactive prototypes built in Unity.
@@ -53,31 +53,31 @@ const Showcase = () => {
 
         {/* Card 2 */}
         <motion.div variants={itemVariants} className="glass showcase-card">
-          <Globe color="#FF00FF" />
+          <Globe color="#38BDF8" />
           <h3>Live Builds</h3>
           <p>
             Playable web builds and interactive prototypes.
           </p>
-          <a href="https://trainee-code.itch.io" target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: '1.5rem', color: '#00FFFF', fontWeight: 'bold' }}>
+          <a href="https://trainee-code.itch.io" target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: '1.5rem', color: 'var(--accent-primary)', fontWeight: 'bold' }}>
             Visit trainee-code.itch.io →
           </a>
         </motion.div>
 
         {/* Card 3 */}
         <motion.div variants={itemVariants} className="glass showcase-card">
-          <PenTool color="#00FFFF" />
+          <PenTool color="#10B981" />
           <h3>Graphic Design</h3>
           <p>
             Specialized in UI/UX for games, digital branding, and technical asset creation utilizing Figma and Adobe Suite.
           </p>
-          <a href="https://drive.google.com/drive/folders/1u8LKZf7xujbc5mO9N8Hq7Yb-a9JoJdND?usp=drive_link" target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: '1.5rem', color: '#00FFFF', fontWeight: 'bold' }}>
+          <a href="https://drive.google.com/drive/folders/1u8LKZf7xujbc5mO9N8Hq7Yb-a9JoJdND?usp=drive_link" target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: '1.5rem', color: 'var(--accent-primary)', fontWeight: 'bold' }}>
             View Design Samples →
           </a>
         </motion.div>
 
         {/* Card 4 */}
         <motion.div variants={itemVariants} className="glass showcase-card">
-          <Boxes color="#FF00FF" />
+          <Boxes color="#38BDF8" />
           <h3>Technical Art</h3>
           <p>
             Low-poly 3D modeling, Unity Timeline cinematics, Cinemachine camera systems, animation integration.
@@ -86,7 +86,7 @@ const Showcase = () => {
 
         {/* Card 5 */}
         <motion.div variants={itemVariants} className="glass showcase-card">
-          <Code2 color="#00FFFF" />
+          <Code2 color="#10B981" />
           <h3>Tech Stack</h3>
           <ul>
             <li><strong>Engine:</strong> Unity (C# Expert)</li>

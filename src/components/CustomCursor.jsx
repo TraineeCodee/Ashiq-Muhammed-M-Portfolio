@@ -65,7 +65,7 @@ const CustomCursor = () => {
         newLevel += 1;
         needed = getXpNeeded(newLevel);
         // Level up popup
-        triggerPopup(`Level Up! ${getLevelName(newLevel)}`, position.x, position.y - 40, '#00FFFF');
+        triggerPopup(`Level Up! ${getLevelName(newLevel)}`, position.x, position.y - 40, '#10B981');
         playLevelUp();
       }
 
@@ -82,11 +82,11 @@ const CustomCursor = () => {
     });
 
     if (sourceText) {
-      triggerPopup(sourceText, position.x, position.y, amount > 15 ? '#FF00FF' : '#00FFFF');
+      triggerPopup(sourceText, position.x, position.y, amount > 15 ? '#38BDF8' : '#10B981');
     }
   };
 
-  const triggerPopup = (text, x, y, color = '#00FFFF') => {
+  const triggerPopup = (text, x, y, color = '#10B981') => {
     const id = Math.random();
     setPopups((prev) => [...prev, { id, text, x, y, color }]);
     setTimeout(() => {
@@ -117,7 +117,7 @@ const CustomCursor = () => {
         id: Math.random(),
         x: Math.random() * (window.innerWidth - 100) + 50,
         y: Math.random() * (window.innerHeight - 100) + 50,
-        color: Math.random() > 0.5 ? '#00FFFF' : '#FF00FF',
+        color: Math.random() > 0.5 ? '#10B981' : '#38BDF8',
         size: Math.random() * 8 + 8,
         pulseSpeed: Math.random() * 2 + 1,
         angle: Math.random() * Math.PI * 2,
@@ -151,7 +151,7 @@ const CustomCursor = () => {
           id,
           x,
           y,
-          color: Math.random() > 0.5 ? '#00FFFF' : '#FF00FF',
+          color: Math.random() > 0.5 ? '#10B981' : '#38BDF8',
           size: 6,
           maxLife: 25,
           life: 25
@@ -349,28 +349,28 @@ const CustomCursor = () => {
           flexDirection: 'column',
           gap: '0.5rem',
           minWidth: '220px',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-          border: '1px solid rgba(0, 255, 255, 0.15)',
+          boxShadow: '0 10px 30px rgba(2, 6, 23, 0.55)',
+          border: '1px solid rgba(var(--accent-primary-rgb), 0.25)',
           pointerEvents: 'auto',
           fontSize: '0.9rem',
           fontFamily: 'Space Grotesk'
         }}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span style={{ color: '#00FFFF', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <span style={{ color: 'var(--accent-primary)', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <Trophy size={16} /> Lvl {level}
           </span>
-          <span style={{ color: '#a0a0a0', fontSize: '0.8rem' }}>{getLevelName(level)}</span>
+          <span style={{ color: 'var(--text-secondary)', fontSize: '0.8rem' }}>{getLevelName(level)}</span>
         </div>
 
         {/* XP Bar */}
-        <div style={{ background: 'rgba(255,255,255,0.05)', height: '6px', borderRadius: '3px', overflow: 'hidden', position: 'relative' }}>
-          <div style={{ width: `${(xp / getXpNeeded(level)) * 100}%`, height: '100%', background: 'linear-gradient(to right, #00FFFF, #FF00FF)', transition: 'width 0.3s' }} />
+        <div style={{ background: 'rgba(148, 163, 184, 0.12)', height: '6px', borderRadius: '3px', overflow: 'hidden', position: 'relative' }}>
+          <div style={{ width: `${(xp / getXpNeeded(level)) * 100}%`, height: '100%', background: 'linear-gradient(to right, #10B981, #38BDF8)', transition: 'width 0.3s' }} />
         </div>
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: '#888' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
           <span>XP: {xp}/{getXpNeeded(level)}</span>
-          <span style={{ color: '#fff' }}>Score: {score}</span>
+          <span style={{ color: 'var(--text-primary)' }}>Score: {score}</span>
         </div>
 
         {/* Combo Tracker */}
@@ -379,13 +379,13 @@ const CustomCursor = () => {
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             style={{ 
-              color: '#FF00FF', 
+              color: 'var(--accent-secondary)', 
               fontSize: '0.75rem', 
               textAlign: 'center', 
               fontWeight: 800,
               textTransform: 'uppercase',
               letterSpacing: '1px',
-              textShadow: '0 0 5px rgba(255,0,255,0.3)'
+              textShadow: '0 0 5px rgba(var(--accent-secondary-rgb), 0.35)'
             }}
           >
             Combo x{combo}! 🔥
@@ -413,10 +413,10 @@ const CustomCursor = () => {
           <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyItems: 'center' }}>
             <Gamepad2 
               size={26} 
-              color={combo > 2 ? '#FF00FF' : '#00FFFF'} 
+              color={combo > 2 ? '#38BDF8' : '#10B981'} 
               style={{ 
                 transform: 'translate(-50%, -50%)',
-                filter: `drop-shadow(0 0 8px ${combo > 2 ? '#FF00FF' : '#00FFFF'})`,
+                filter: `drop-shadow(0 0 8px ${combo > 2 ? '#38BDF8' : '#10B981'})`,
                 transition: 'color 0.2s'
               }} 
             />
@@ -459,7 +459,7 @@ const CustomCursor = () => {
             width: `${gem.size}px`,
             height: `${gem.size}px`,
             border: `2px solid ${gem.color}`,
-            background: 'rgba(5, 5, 5, 0.4)',
+            background: 'rgba(7, 11, 20, 0.5)',
             boxShadow: gem.isAttracted 
               ? `0 0 25px ${gem.color}` 
               : `0 0 12px ${gem.color}`,
@@ -473,7 +473,7 @@ const CustomCursor = () => {
           }}
         >
           {/* Inner glowing pixel spark */}
-          <div style={{ width: '4px', height: '4px', background: '#fff', borderRadius: '50%' }} />
+          <div style={{ width: '4px', height: '4px', background: '#F8FAFC', borderRadius: '50%' }} />
         </div>
       ))}
 
@@ -496,7 +496,7 @@ const CustomCursor = () => {
               fontSize: '0.85rem',
               zIndex: 999998,
               pointerEvents: 'none',
-              textShadow: '0 0 6px rgba(0,0,0,0.8), 0 0 4px rgba(0,255,255,0.4)',
+              textShadow: '0 0 6px rgba(2, 6, 23, 0.85), 0 0 4px rgba(16, 185, 129, 0.35)',
             }}
           >
             {popup.text}

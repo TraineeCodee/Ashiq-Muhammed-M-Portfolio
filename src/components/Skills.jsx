@@ -49,8 +49,8 @@ const Skills = () => {
         transition={{ duration: 0.8 }}
         style={{ textAlign: 'center', marginBottom: '3rem' }}
       >
-        <h2 style={{ fontSize: '3rem', color: '#ffffff', letterSpacing: '-1px' }}>Core Skills</h2>
-        <div style={{ width: '50px', height: '3px', background: 'linear-gradient(to right, #00FFFF, #FF00FF)', margin: '1rem auto' }}></div>
+        <h2 style={{ fontSize: '3rem', color: 'var(--text-primary)', letterSpacing: '-1px' }}>Core Skills</h2>
+        <div style={{ width: '50px', height: '3px', background: 'linear-gradient(to right, var(--accent-primary), var(--accent-secondary))', margin: '1rem auto' }}></div>
       </motion.div>
 
       <motion.div 
@@ -71,17 +71,17 @@ const Skills = () => {
           <motion.div
             key={index}
             variants={itemVariants}
-            whileHover={{ scale: 1.1, y: -5, boxShadow: '0 10px 20px rgba(0, 255, 255, 0.2)' }}
+            whileHover={{ scale: 1.1, y: -5, boxShadow: '0 10px 20px rgba(16, 185, 129, 0.22)' }}
             style={{
               padding: '1rem 2rem',
-              background: 'rgba(255, 255, 255, 0.03)',
+              background: 'var(--glass-bg)',
               backdropFilter: 'blur(10px)',
               borderRadius: '50px',
-              border: `1px solid ${index % 2 === 0 ? 'rgba(0, 255, 255, 0.2)' : 'rgba(255, 0, 255, 0.2)'}`,
-              color: '#ffffff',
+              border: `1px solid ${index % 2 === 0 ? 'rgba(16, 185, 129, 0.32)' : 'rgba(56, 189, 248, 0.32)'}`,
+              color: 'var(--text-primary)',
               fontSize: '1.2rem',
               fontWeight: 500,
-              boxShadow: '0 4px 6px rgba(0,0,0,0.1)'
+              boxShadow: '0 4px 6px rgba(2, 6, 23, 0.25)'
             }}
           >
             {skill}

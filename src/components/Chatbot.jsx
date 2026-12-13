@@ -170,7 +170,7 @@ const Chatbot = () => {
               href="https://github.com/TraineeCodee?tab=repositories" 
               target="_blank" 
               rel="noreferrer" 
-              style={{ color: '#00FFFF', textDecoration: 'underline', fontWeight: 700, cursor: 'none' }}
+              style={{ color: 'var(--accent-primary)', textDecoration: 'underline', fontWeight: 700, cursor: 'none' }}
             >
               GitHub Repositories List →
             </a>
@@ -186,7 +186,7 @@ const Chatbot = () => {
               href="https://drive.google.com/drive/folders/1u8LKZf7xujbc5mO9N8Hq7Yb-a9JoJdND?usp=drive_link" 
               target="_blank" 
               rel="noreferrer" 
-              style={{ color: '#FF00FF', textDecoration: 'underline', fontWeight: 700, cursor: 'none' }}
+              style={{ color: 'var(--accent-secondary)', textDecoration: 'underline', fontWeight: 700, cursor: 'none' }}
             >
               Google Drive Portfolio Samples →
             </a>
@@ -265,7 +265,7 @@ const Chatbot = () => {
               href="https://github.com/TraineeCodee?tab=repositories" 
               target="_blank" 
               rel="noreferrer" 
-              style={{ color: '#00FFFF', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
+              style={{ color: 'var(--accent-primary)', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
             >
               GitHub Code Repositories 💻
             </a>
@@ -273,7 +273,7 @@ const Chatbot = () => {
               href="https://drive.google.com/drive/folders/1u8LKZf7xujbc5mO9N8Hq7Yb-a9JoJdND?usp=drive_link" 
               target="_blank" 
               rel="noreferrer" 
-              style={{ color: '#FF00FF', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
+              style={{ color: 'var(--accent-secondary)', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
             >
               Google Drive Design Samples 📁
             </a>
@@ -288,9 +288,9 @@ const Chatbot = () => {
         <div>
           ✉️ Let's connect!
           <br /><br />
-          Email: <a href="mailto:ashiq.muhammed.designer@gmail.com" style={{ color: '#00FFFF', textDecoration: 'underline', cursor: 'none' }}>ashiq.muhammed.designer@gmail.com</a>
+          Email: <a href="mailto:ashiq.muhammed.designer@gmail.com" style={{ color: 'var(--accent-primary)', textDecoration: 'underline', cursor: 'none' }}>ashiq.muhammed.designer@gmail.com</a>
           <br />
-          Phone: <a href="tel:+918848427429" style={{ color: '#FF00FF', textDecoration: 'underline', cursor: 'none' }}>+91 88484 27429</a>
+          Phone: <a href="tel:+918848427429" style={{ color: 'var(--accent-secondary)', textDecoration: 'underline', cursor: 'none' }}>+91 88484 27429</a>
           <br /><br />
           Based in Kerala, India. Working globally!
         </div>
@@ -341,20 +341,20 @@ const Chatbot = () => {
       <div className="chatbot-trigger-container">
         <motion.button
           onClick={() => setIsOpen(!isOpen)}
-          whileHover={{ scale: 1.1, boxShadow: '0 0 20px rgba(0, 255, 255, 0.4)' }}
+          whileHover={{ scale: 1.1, boxShadow: '0 0 20px rgba(16, 185, 129, 0.4)' }}
           whileTap={{ scale: 0.95 }}
           style={{
             width: '60px',
             height: '60px',
             borderRadius: '50%',
-            background: 'rgba(5, 5, 5, 0.65)',
-            border: '2px solid #00FFFF',
-            color: '#00FFFF',
+            background: 'rgba(11, 17, 32, 0.85)',
+            border: '2px solid var(--accent-primary)',
+            color: 'var(--accent-primary)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             cursor: 'none',
-            boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
+            boxShadow: '0 10px 30px rgba(2, 6, 23, 0.55)',
             backdropFilter: 'blur(10px)',
             WebkitBackdropFilter: 'blur(10px)'
           }}
@@ -370,14 +370,14 @@ const Chatbot = () => {
                   position: 'absolute',
                   inset: '-6px',
                   borderRadius: '50%',
-                  border: '2px dashed #00FFFF',
+                  border: '2px dashed var(--accent-primary)',
                   opacity: 0.8
                 }}
                 animate={{ rotate: 360 }}
                 transition={{ repeat: Infinity, duration: 4, ease: 'linear' }}
               />
               {/* Cyber Spider Vector Icon */}
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00FFFF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ filter: 'drop-shadow(0 0 5px rgba(0, 255, 255, 0.6))' }}>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#10B981" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ filter: 'drop-shadow(0 0 5px rgba(16, 185, 129, 0.55))' }}>
                 <circle cx="12" cy="13" r="3" />
                 <circle cx="12" cy="8" r="2" />
                 <circle cx="12" cy="4" r="1" />
@@ -408,8 +408,8 @@ const Chatbot = () => {
               display: 'flex',
               flexDirection: 'column',
               overflow: 'hidden',
-              boxShadow: '0 15px 40px rgba(0,0,0,0.6)',
-              border: '1px solid rgba(0, 255, 255, 0.2)',
+              boxShadow: '0 15px 40px rgba(2, 6, 23, 0.65)',
+              border: '1px solid rgba(var(--accent-primary-rgb), 0.25)',
               pointerEvents: 'auto',
               fontFamily: 'Space Grotesk'
             }}
@@ -417,22 +417,22 @@ const Chatbot = () => {
             {/* Header */}
             <div className="chatbot-header" style={{
               padding: '1.2rem',
-              background: 'rgba(0, 255, 255, 0.05)',
-              borderBottom: '1px solid rgba(0, 255, 255, 0.1)',
+              background: 'rgba(var(--accent-primary-rgb), 0.07)',
+              borderBottom: '1px solid rgba(var(--accent-primary-rgb), 0.15)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between'
             }} >
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-                <Bot size={22} color="#00FFFF" style={{ filter: 'drop-shadow(0 0 4px rgba(0,255,255,0.4))' }} />
+                <Bot size={22} color="#10B981" style={{ filter: 'drop-shadow(0 0 4px rgba(16, 185, 129, 0.4))' }} />
                 <div>
-                  <h4 style={{ color: '#fff', fontSize: '1.1rem', margin: 0, fontWeight: 700 }}>VibeBot</h4>
-                  <span style={{ color: '#00FFFF', fontSize: '0.75rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px' }}>AI Companion</span>
+                  <h4 style={{ color: 'var(--text-primary)', fontSize: '1.1rem', margin: 0, fontWeight: 700 }}>VibeBot</h4>
+                  <span style={{ color: 'var(--accent-primary)', fontSize: '0.75rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '1px' }}>AI Companion</span>
                 </div>
               </div>
               <button 
                 onClick={() => setIsOpen(false)}
-                style={{ background: 'none', border: 'none', color: '#888', cursor: 'none', display: 'flex', alignItems: 'center' }}
+                style={{ background: 'none', border: 'none', color: 'var(--text-secondary)', cursor: 'none', display: 'flex', alignItems: 'center' }}
               >
                 <X size={18} />
               </button>
@@ -455,11 +455,11 @@ const Chatbot = () => {
                   style={{
                     alignSelf: msg.sender === 'user' ? 'flex-end' : 'flex-start',
                     maxWidth: '85%',
-                    background: msg.sender === 'user' ? 'rgba(0, 255, 255, 0.1)' : 'rgba(255, 255, 255, 0.03)',
-                    border: msg.sender === 'user' ? '1px solid rgba(0, 255, 255, 0.3)' : '1px solid rgba(255, 255, 255, 0.05)',
+                    background: msg.sender === 'user' ? 'rgba(var(--accent-primary-rgb), 0.14)' : 'rgba(148, 163, 184, 0.07)',
+                    border: msg.sender === 'user' ? '1px solid rgba(var(--accent-primary-rgb), 0.35)' : '1px solid var(--glass-border)',
                     borderRadius: msg.sender === 'user' ? '16px 16px 2px 16px' : '16px 16px 16px 2px',
                     padding: '0.8rem 1rem',
-                    color: msg.sender === 'user' ? '#fff' : '#dfdfdf',
+                    color: msg.sender === 'user' ? 'var(--text-primary)' : 'var(--text-muted)',
                     fontSize: '0.88rem',
                     lineHeight: 1.45,
                     whiteSpace: 'pre-line',
@@ -471,9 +471,9 @@ const Chatbot = () => {
                 >
                   {msg.isTyping ? (
                     <div style={{ display: 'flex', gap: '0.3rem', padding: '0.2rem 0', alignSelf: 'flex-start' }}>
-                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0 }} style={{ width: '6px', height: '6px', background: '#00FFFF', borderRadius: '50%' }} />
-                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0.15 }} style={{ width: '6px', height: '6px', background: '#00FFFF', borderRadius: '50%' }} />
-                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0.3 }} style={{ width: '6px', height: '6px', background: '#00FFFF', borderRadius: '50%' }} />
+                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0 }} style={{ width: '6px', height: '6px', background: 'var(--accent-primary)', borderRadius: '50%' }} />
+                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0.15 }} style={{ width: '6px', height: '6px', background: 'var(--accent-primary)', borderRadius: '50%' }} />
+                      <motion.div animate={{ y: [0, -6, 0] }} transition={{ repeat: Infinity, duration: 0.6, delay: 0.3 }} style={{ width: '6px', height: '6px', background: 'var(--accent-primary)', borderRadius: '50%' }} />
                     </div>
                   ) : (
                     msg.text
@@ -489,8 +489,8 @@ const Chatbot = () => {
               display: 'flex',
               flexWrap: 'wrap',
               gap: '0.45rem',
-              background: 'rgba(5, 5, 5, 0.2)',
-              borderTop: '1px solid rgba(255,255,255,0.03)'
+              background: 'rgba(11, 17, 32, 0.45)',
+              borderTop: '1px solid var(--glass-border)'
             }}>
               {menus[currentMenu].map((q, idx) => (
                 <button
@@ -498,10 +498,10 @@ const Chatbot = () => {
                   onClick={() => handleMenuClick(q)}
                   className="chatbot-chip"
                   style={{
-                    background: 'rgba(255, 255, 255, 0.03)',
-                    border: '1px solid rgba(255, 255, 255, 0.08)',
+                    background: 'rgba(148, 163, 184, 0.06)',
+                    border: '1px solid var(--glass-border)',
                     borderRadius: '20px',
-                    color: '#a0a0a0',
+                    color: 'var(--text-secondary)',
                     padding: '0.45rem 0.9rem',
                     fontSize: '0.78rem',
                     cursor: 'none',
@@ -509,15 +509,15 @@ const Chatbot = () => {
                     fontWeight: 500
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = '#00FFFF';
-                    e.currentTarget.style.color = '#fff';
-                    e.currentTarget.style.background = 'rgba(0, 255, 255, 0.06)';
-                    e.currentTarget.style.boxShadow = '0 0 8px rgba(0, 255, 255, 0.15)';
+                    e.currentTarget.style.borderColor = '#10B981';
+                    e.currentTarget.style.color = '#F8FAFC';
+                    e.currentTarget.style.background = 'rgba(16, 185, 129, 0.1)';
+                    e.currentTarget.style.boxShadow = '0 0 8px rgba(16, 185, 129, 0.2)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.08)';
-                    e.currentTarget.style.color = '#a0a0a0';
-                    e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)';
+                    e.currentTarget.style.borderColor = 'rgba(148, 163, 184, 0.16)';
+                    e.currentTarget.style.color = '#94A3B8';
+                    e.currentTarget.style.background = 'rgba(148, 163, 184, 0.06)';
                     e.currentTarget.style.boxShadow = 'none';
                   }}
                 >
@@ -532,10 +532,10 @@ const Chatbot = () => {
               className="chatbot-input-form"
               style={{
                 padding: '1rem',
-                borderTop: '1px solid rgba(0, 255, 255, 0.1)',
+                borderTop: '1px solid rgba(var(--accent-primary-rgb), 0.15)',
                 display: 'flex',
                 gap: '0.6rem',
-                background: 'rgba(5, 5, 5, 0.45)'
+                background: 'rgba(11, 17, 32, 0.65)'
               }}
             >
               <input
@@ -545,11 +545,11 @@ const Chatbot = () => {
                 placeholder="Ask about skills, projects..."
                 style={{
                   flex: 1,
-                  background: 'rgba(255,255,255,0.02)',
-                  border: '1px solid rgba(255,255,255,0.1)',
+                  background: 'rgba(15, 23, 42, 0.6)',
+                  border: '1px solid var(--glass-border)',
                   borderRadius: '12px',
                   padding: '0.6rem 1rem',
-                  color: '#fff',
+                  color: 'var(--text-primary)',
                   fontSize: '0.9rem',
                   outline: 'none',
                   fontFamily: 'Space Grotesk'
@@ -558,7 +558,7 @@ const Chatbot = () => {
               <button 
                 type="submit"
                 style={{
-                  background: '#00FFFF',
+                  background: 'var(--accent-primary)',
                   border: 'none',
                   borderRadius: '12px',
                   width: '40px',
@@ -566,9 +566,9 @@ const Chatbot = () => {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#050505',
+                  color: 'var(--bg-color)',
                   cursor: 'none',
-                  boxShadow: '0 0 10px rgba(0,255,255,0.3)'
+                  boxShadow: '0 0 10px rgba(var(--accent-primary-rgb), 0.35)'
                 }}
               >
                 <Send size={16} />
