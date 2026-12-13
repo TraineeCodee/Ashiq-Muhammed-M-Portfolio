@@ -51,6 +51,7 @@ const Chatbot = () => {
     works: [
       { text: 'GitHub Repos 💻', action: 'link_github', xp: 10 },
       { text: 'Drive Designs 📁', action: 'link_drive', xp: 10 },
+      { text: 'YouTube Edits 🎬', action: 'link_youtube', xp: 10 },
       { text: '🏠 Back to Main', action: 'back_main', xp: 2 }
     ],
     secrets: [
@@ -197,6 +198,22 @@ const Chatbot = () => {
           </div>
         );
         break;
+      case 'link_youtube':
+        replyText = (
+          <div>
+            🎬 Watch Ashiq's video edits &amp; clips on YouTube:
+            <br /><br />
+            <a 
+              href="https://www.youtube.com/@lowendgamer3107" 
+              target="_blank" 
+              rel="noreferrer" 
+              style={{ color: 'var(--accent-primary)', textDecoration: 'underline', fontWeight: 700, cursor: 'none' }}
+            >
+              YouTube Channel (@lowendgamer3107) →
+            </a>
+          </div>
+        );
+        break;
 
       // Secrets category replies
       case 'claim_xp':
@@ -280,6 +297,14 @@ const Chatbot = () => {
               style={{ color: 'var(--accent-secondary)', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
             >
               Google Drive Design Samples 📁
+            </a>
+            <a 
+              href="https://www.youtube.com/@lowendgamer3107" 
+              target="_blank" 
+              rel="noreferrer" 
+              style={{ color: 'var(--accent-primary)', textDecoration: 'underline', fontWeight: 600, cursor: 'none' }}
+            >
+              YouTube Video Edits (@lowendgamer3107) 🎬
             </a>
           </div>
         </div>

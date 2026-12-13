@@ -23,51 +23,78 @@ const editingTools = [
   }
 ];
 
-// Add your YouTube embed URLs, Google Drive preview URLs, or local /videos/*.mp4 paths to videoUrl
 const videoEdits = [
   {
-    id: 'commercial-brand-reel',
-    title: 'Brand & Product Promo Reel',
-    tool: 'Filmcraft · CapCut',
-    duration: '0:45',
-    format: '9:16 / 16:9',
-    description: 'High-retention promotional cuts with beat-synced transitions, kinetic captions, and clean brand typography for launches and ads.',
-    deliverables: ['Pacing & Hook Structure', 'Dynamic Subtitles', 'Sound Design'],
-    accent: 'var(--accent-primary)',
-    videoUrl: ''
+    id: 'uyvCVTFagNk',
+    youtubeId: 'uyvCVTFagNk',
+    watchUrl: 'https://www.youtube.com/watch?v=uyvCVTFagNk',
+    title: 'GIFTED | Some Bonds Are Beyond Words',
+    tool: 'Filmcraft · DaVinci Resolve',
+    duration: '1:14',
+    format: '16:9 Edit',
+    description: 'Emotional narrative cut synced to music pacing, smooth dissolves, and balanced color tones.',
+    deliverables: ['Story Pacing', 'Music Sync', 'Color Grade'],
+    accent: 'var(--accent-primary)'
   },
   {
-    id: 'cinematic-color-grade',
-    title: 'Cinematic Color & Storytelling Edit',
-    tool: 'DaVinci Resolve',
-    duration: '2:30',
-    format: '4K · 16:9',
-    description: 'Color-graded narrative and documentary-style edits featuring balanced skin tones, filmic LUT workflows, and mastered audio.',
-    deliverables: ['Node-Based Color Grade', 'Audio Mixing', 'Multi-Cam Sync'],
-    accent: 'var(--accent-secondary)',
-    videoUrl: ''
-  },
-  {
-    id: 'gaming-creator-montage',
-    title: 'Gaming & Creator Highlight Edit',
+    id: 'JCXpVeXgvbg',
+    youtubeId: 'JCXpVeXgvbg',
+    watchUrl: 'https://www.youtube.com/watch?v=JCXpVeXgvbg',
+    title: 'Fa Fa Sher of Arabia — Deadpool Edit',
     tool: 'CapCut · DaVinci Resolve',
-    duration: '1:15',
-    format: '1080p · 60fps',
-    description: 'Fast-paced gameplay trailers, Unity showcase reels, and YouTube creator highlights built with speed ramps and SFX layering.',
-    deliverables: ['Speed Ramps & VFX', 'SFX Layering', 'Thumbnail Frames'],
-    accent: 'var(--accent-primary)',
-    videoUrl: ''
+    duration: '1:20',
+    format: '16:9 Edit',
+    description: 'High-energy character edit with beat-matched cuts, punchy transitions, and stylized audio timing.',
+    deliverables: ['Beat Sync', 'Dynamic Cuts', 'SFX Timing'],
+    accent: 'var(--accent-secondary)'
   },
   {
-    id: 'social-short-form-pack',
-    title: 'Short-Form Social Media Pack',
+    id: 'i_CXwFnAjkQ',
+    youtubeId: 'i_CXwFnAjkQ',
+    watchUrl: 'https://www.youtube.com/watch?v=i_CXwFnAjkQ',
+    title: 'ALL TIME ANBARUKKUN — Spider-Man Edit',
+    tool: 'Filmcraft · CapCut',
+    duration: '1:23',
+    format: '16:9 Edit',
+    description: 'Action-driven montage combining crisp scene transitions, velocity ramps, and cinematic framing.',
+    deliverables: ['Velocity Ramps', 'Montage Flow', 'Sound Mix'],
+    accent: 'var(--accent-primary)'
+  },
+  {
+    id: 'yOLGkKNPdSk',
+    youtubeId: 'yOLGkKNPdSk',
+    watchUrl: 'https://www.youtube.com/watch?v=yOLGkKNPdSk',
+    title: 'FURIOUS — Veera Wild Theme (4K Edit)',
+    tool: 'DaVinci Resolve',
+    duration: '1:19',
+    format: '4K · 16:9',
+    description: '4K showcase edit built around dramatic build-up, high-contrast color grading, and impactful bass hits.',
+    deliverables: ['4K Export', 'Dramatic Grade', 'Audio Punch'],
+    accent: 'var(--accent-secondary)'
+  },
+  {
+    id: 'goliXsiaooQ',
+    youtubeId: 'goliXsiaooQ',
+    watchUrl: 'https://www.youtube.com/shorts/goliXsiaooQ',
+    title: 'World Cup Chills — Football Edit',
+    tool: 'CapCut',
+    duration: 'Short',
+    format: '9:16 Short',
+    description: 'Vertical short-form sports edit optimized for retention with fast cuts and atmospheric sound design.',
+    deliverables: ['Vertical 9:16', 'Hook Pacing', 'Sports SFX'],
+    accent: 'var(--accent-primary)'
+  },
+  {
+    id: 'xQ9DBGMGnFw',
+    youtubeId: 'xQ9DBGMGnFw',
+    watchUrl: 'https://www.youtube.com/shorts/xQ9DBGMGnFw',
+    title: 'Ghost Call of Duty — Gaming Status',
     tool: 'CapCut · Filmcraft',
-    duration: '0:30',
-    format: 'Reels / Shorts',
-    description: 'Scroll-stopping vertical edits tailored for Instagram Reels, YouTube Shorts, and LinkedIn video posts with crisp visual hierarchy.',
-    deliverables: ['Retention Hooks', 'Animated Callouts', 'Platform Export'],
-    accent: 'var(--accent-secondary)',
-    videoUrl: ''
+    duration: 'Short',
+    format: '9:16 Short',
+    description: 'Stylized gaming status edit featuring moody color contrast, sharp cuts, and synced audio drops.',
+    deliverables: ['Gaming Edit', 'Color Contrast', 'Short-Form'],
+    accent: 'var(--accent-secondary)'
   }
 ];
 
@@ -92,7 +119,7 @@ const VideoEdits = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '-100px' }}
         transition={{ duration: 0.8 }}
-        style={{ textAlign: 'center', marginBottom: '2.5rem', maxWidth: '760px' }}
+        style={{ textAlign: 'center', marginBottom: '2.5rem', maxWidth: '780px' }}
       >
         <span
           style={{
@@ -106,7 +133,7 @@ const VideoEdits = () => {
             fontFamily: 'Space Grotesk'
           }}
         >
-          Client Service Offering
+          Client Service Offering · @lowendgamer3107
         </span>
         <h2 className="showcase-title">Video Edits Showcase</h2>
         <p style={{ fontSize: '1.15rem', color: 'var(--text-secondary)', marginTop: '1rem', lineHeight: 1.6 }}>
@@ -115,6 +142,32 @@ const VideoEdits = () => {
           <strong style={{ color: 'var(--text-primary)' }}>CapCut</strong>, and{' '}
           <strong style={{ color: 'var(--text-primary)' }}>DaVinci Resolve</strong>.
         </p>
+
+        <div style={{ marginTop: '1.25rem' }}>
+          <a
+            href="https://www.youtube.com/@lowendgamer3107"
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.5rem',
+              padding: '0.55rem 1.25rem',
+              borderRadius: '999px',
+              background: 'rgba(var(--accent-primary-rgb), 0.12)',
+              border: '1px solid rgba(var(--accent-primary-rgb), 0.35)',
+              color: 'var(--accent-primary)',
+              fontSize: '0.88rem',
+              fontWeight: 700,
+              fontFamily: 'Space Grotesk'
+            }}
+          >
+            <Video size={16} />
+            Visit YouTube Channel (@lowendgamer3107)
+            <ArrowUpRight size={16} />
+          </a>
+        </div>
+
         <div
           style={{
             width: '60px',
@@ -170,7 +223,7 @@ const VideoEdits = () => {
         className="showcase-grid"
         style={{
           width: '100%',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))'
+          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))'
         }}
       >
         {videoEdits.map((edit, idx) => (
@@ -179,7 +232,7 @@ const VideoEdits = () => {
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.55, delay: idx * 0.1 }}
+            transition={{ duration: 0.55, delay: idx * 0.08 }}
             className="glass"
             style={{
               padding: '1.5rem',
@@ -191,7 +244,7 @@ const VideoEdits = () => {
             }}
           >
             <div>
-              {/* 16:9 Preview Frame */}
+              {/* 16:9 YouTube Thumbnail Preview Frame */}
               <button
                 type="button"
                 onClick={() => setActiveEdit(edit)}
@@ -200,20 +253,41 @@ const VideoEdits = () => {
                   aspectRatio: '16 / 9',
                   borderRadius: '14px',
                   border: `1px solid ${edit.accent === 'var(--accent-primary)' ? 'rgba(var(--accent-primary-rgb), 0.32)' : 'rgba(var(--accent-secondary-rgb), 0.32)'}`,
-                  background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.96))',
+                  background: '#070B14',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  gap: '0.6rem',
                   position: 'relative',
                   overflow: 'hidden',
                   marginBottom: '1.25rem',
                   color: 'var(--text-primary)',
-                  cursor: 'pointer'
+                  cursor: 'pointer',
+                  padding: 0
                 }}
-                aria-label={`Preview ${edit.title}`}
+                aria-label={`Play ${edit.title}`}
               >
+                <img
+                  src={`https://img.youtube.com/vi/${edit.youtubeId}/hqdefault.jpg`}
+                  alt={edit.title}
+                  loading="lazy"
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    filter: 'brightness(0.75) contrast(1.05)'
+                  }}
+                />
+                <div
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    background: 'linear-gradient(to top, rgba(7, 11, 20, 0.78) 0%, rgba(7, 11, 20, 0.15) 60%, rgba(7, 11, 20, 0.45) 100%)'
+                  }}
+                />
+
                 <div
                   style={{
                     position: 'absolute',
@@ -223,10 +297,11 @@ const VideoEdits = () => {
                     fontFamily: 'Space Grotesk',
                     fontWeight: 700,
                     color: edit.accent,
-                    background: 'rgba(7, 11, 20, 0.8)',
+                    background: 'rgba(7, 11, 20, 0.86)',
                     padding: '0.2rem 0.55rem',
                     borderRadius: '999px',
-                    border: '1px solid var(--glass-border)'
+                    border: '1px solid var(--glass-border)',
+                    zIndex: 2
                   }}
                 >
                   {edit.format}
@@ -238,11 +313,12 @@ const VideoEdits = () => {
                     right: '0.75rem',
                     fontSize: '0.7rem',
                     fontFamily: 'Space Grotesk',
-                    color: 'var(--text-secondary)',
-                    background: 'rgba(7, 11, 20, 0.8)',
+                    color: 'var(--text-primary)',
+                    background: 'rgba(7, 11, 20, 0.86)',
                     padding: '0.2rem 0.55rem',
                     borderRadius: '999px',
-                    border: '1px solid var(--glass-border)'
+                    border: '1px solid var(--glass-border)',
+                    zIndex: 2
                   }}
                 >
                   {edit.duration}
@@ -250,22 +326,21 @@ const VideoEdits = () => {
 
                 <div
                   style={{
-                    width: '48px',
-                    height: '48px',
+                    width: '52px',
+                    height: '52px',
                     borderRadius: '50%',
-                    background: 'rgba(var(--accent-primary-rgb), 0.14)',
-                    border: `1px solid ${edit.accent}`,
+                    background: 'rgba(7, 11, 20, 0.82)',
+                    border: `2px solid ${edit.accent}`,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: edit.accent
+                    color: edit.accent,
+                    boxShadow: '0 0 20px rgba(2, 6, 23, 0.65)',
+                    zIndex: 2
                   }}
                 >
-                  <Play size={20} />
+                  <Play size={22} />
                 </div>
-                <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontFamily: 'Space Grotesk' }}>
-                  {edit.videoUrl ? 'Play Edit Sample' : 'View Edit Breakdown'}
-                </span>
               </button>
 
               <div
@@ -286,11 +361,11 @@ const VideoEdits = () => {
                 <span>{edit.tool}</span>
               </div>
 
-              <h3 style={{ fontSize: '1.35rem', color: 'var(--text-primary)', marginBottom: '0.6rem' }}>
+              <h3 style={{ fontSize: '1.25rem', color: 'var(--text-primary)', marginBottom: '0.6rem', lineHeight: 1.3 }}>
                 {edit.title}
               </h3>
 
-              <p style={{ fontSize: '0.98rem', color: 'var(--text-secondary)', lineHeight: 1.55 }}>
+              <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', lineHeight: 1.55 }}>
                 {edit.description}
               </p>
             </div>
@@ -314,26 +389,47 @@ const VideoEdits = () => {
                 ))}
               </div>
 
-              <a
-                href="#contact"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.4rem',
-                  color: edit.accent,
-                  fontWeight: 700,
-                  fontSize: '0.92rem',
-                  fontFamily: 'Space Grotesk'
-                }}
-              >
-                Book Similar Edit <ArrowUpRight size={16} />
-              </a>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  onClick={() => setActiveEdit(edit)}
+                  style={{
+                    background: 'transparent',
+                    border: 'none',
+                    padding: 0,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem',
+                    color: edit.accent,
+                    fontWeight: 700,
+                    fontSize: '0.9rem',
+                    fontFamily: 'Space Grotesk',
+                    cursor: 'pointer'
+                  }}
+                >
+                  Watch Clip <Play size={14} />
+                </button>
+                <a
+                  href="#contact"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem',
+                    color: 'var(--text-muted)',
+                    fontWeight: 600,
+                    fontSize: '0.88rem',
+                    fontFamily: 'Space Grotesk'
+                  }}
+                >
+                  Book Edit <ArrowUpRight size={15} />
+                </a>
+              </div>
             </div>
           </motion.div>
         ))}
       </div>
 
-      {/* Preview / Breakdown Modal */}
+      {/* YouTube Player Modal */}
       <AnimatePresence>
         {activeEdit && (
           <motion.div
@@ -344,7 +440,7 @@ const VideoEdits = () => {
             style={{
               position: 'fixed',
               inset: 0,
-              background: 'rgba(2, 6, 23, 0.82)',
+              background: 'rgba(2, 6, 23, 0.85)',
               backdropFilter: 'blur(8px)',
               zIndex: 10001,
               display: 'flex',
@@ -360,11 +456,11 @@ const VideoEdits = () => {
               onClick={(e) => e.stopPropagation()}
               className="glass no-hover-xp"
               style={{
-                maxWidth: '640px',
+                maxWidth: '760px',
                 width: '100%',
                 background: 'var(--surface-color)',
                 border: '1px solid rgba(var(--accent-primary-rgb), 0.35)',
-                padding: '2rem',
+                padding: '1.75rem',
                 position: 'relative'
               }}
             >
@@ -390,36 +486,48 @@ const VideoEdits = () => {
                 <span>{activeEdit.tool} · {activeEdit.format}</span>
               </div>
 
-              <h3 style={{ fontSize: '1.6rem', color: 'var(--text-primary)', marginBottom: '0.85rem' }}>
+              <h3 style={{ fontSize: '1.45rem', color: 'var(--text-primary)', marginBottom: '1rem', paddingRight: '2rem' }}>
                 {activeEdit.title}
               </h3>
 
-              {activeEdit.videoUrl ? (
-                <div style={{ width: '100%', aspectRatio: '16 / 9', borderRadius: '12px', overflow: 'hidden', marginBottom: '1.25rem', border: '1px solid var(--glass-border)' }}>
-                  <video src={activeEdit.videoUrl} controls style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-                </div>
-              ) : (
-                <div
+              <div
+                style={{
+                  width: '100%',
+                  aspectRatio: '16 / 9',
+                  borderRadius: '12px',
+                  overflow: 'hidden',
+                  marginBottom: '1.25rem',
+                  border: '1px solid var(--glass-border)',
+                  background: '#000'
+                }}
+              >
+                <iframe
+                  src={`https://www.youtube.com/embed/${activeEdit.youtubeId}?autoplay=1`}
+                  title={activeEdit.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  style={{ width: '100%', height: '100%', border: 'none' }}
+                />
+              </div>
+
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+                <a
+                  href={activeEdit.watchUrl}
+                  target="_blank"
+                  rel="noreferrer"
                   style={{
-                    width: '100%',
-                    padding: '2rem 1.5rem',
-                    borderRadius: '12px',
-                    background: 'var(--surface-elevated)',
-                    border: '1px solid var(--glass-border)',
-                    marginBottom: '1.25rem',
-                    textAlign: 'center'
+                    color: 'var(--accent-secondary)',
+                    fontWeight: 600,
+                    fontSize: '0.9rem',
+                    fontFamily: 'Space Grotesk',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem'
                   }}
                 >
-                  <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                    {activeEdit.description}
-                  </p>
-                  <p style={{ color: 'var(--accent-primary)', fontSize: '0.85rem', marginTop: '0.85rem', fontFamily: 'Space Grotesk' }}>
-                    Want to see full client reels or start a custom edit? Reach out via the Contact Terminal below.
-                  </p>
-                </div>
-              )}
+                  Open on YouTube <ArrowUpRight size={15} />
+                </a>
 
-              <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
                 <a
                   href="#contact"
                   onClick={() => setActiveEdit(null)}

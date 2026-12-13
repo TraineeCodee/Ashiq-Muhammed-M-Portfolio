@@ -91,9 +91,14 @@ const Showcase = () => {
           <p>
             Custom video editing for brands, creators, and trailers using Filmcraft, CapCut, and DaVinci Resolve.
           </p>
-          <a href="#video-edits" style={{ display: 'inline-block', marginTop: '1.5rem', color: 'var(--accent-secondary)', fontWeight: 'bold' }}>
-            Explore Video Edits →
-          </a>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginTop: '1.5rem' }}>
+            <a href="#video-edits" style={{ color: 'var(--accent-secondary)', fontWeight: 'bold' }}>
+              Watch Video Edits Showcase →
+            </a>
+            <a href="https://www.youtube.com/@lowendgamer3107" target="_blank" rel="noreferrer" style={{ color: 'var(--accent-primary)', fontWeight: 'bold' }}>
+              YouTube (@lowendgamer3107) →
+            </a>
+          </div>
         </motion.div>
 
         {/* Card 6 */}
