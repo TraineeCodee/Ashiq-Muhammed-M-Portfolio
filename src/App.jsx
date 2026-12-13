@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Details from './components/Details';
 import Skills from './components/Skills';
 import Showcase from './components/Showcase';
+import VideoEdits from './components/VideoEdits';
 import Experience from './components/Experience';
 import WhyChooseMe from './components/WhyChooseMe';
 import FAQ from './components/FAQ';
@@ -353,6 +354,7 @@ function App() {
         <Details />
         <Skills />
         <Showcase />
+        <VideoEdits />
         <Experience />
         <WhyChooseMe />
         <FAQ />
