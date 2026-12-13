@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Gamepad2, Globe, PenTool, Boxes, Code2 } from 'lucide-react';
+import { Gamepad2, Globe, PenTool, Boxes, Code2, Film } from 'lucide-react';
 
 const Showcase = () => {
   const containerVariants = {
@@ -86,11 +86,24 @@ const Showcase = () => {
 
         {/* Card 5 */}
         <motion.div variants={itemVariants} className="glass showcase-card">
+          <Film color="#38BDF8" />
+          <h3>Video Editing</h3>
+          <p>
+            Custom video editing for brands, creators, and trailers using Filmcraft, CapCut, and DaVinci Resolve.
+          </p>
+          <a href="#video-edits" style={{ display: 'inline-block', marginTop: '1.5rem', color: 'var(--accent-secondary)', fontWeight: 'bold' }}>
+            Explore Video Edits →
+          </a>
+        </motion.div>
+
+        {/* Card 6 */}
+        <motion.div variants={itemVariants} className="glass showcase-card">
           <Code2 color="#10B981" />
           <h3>Tech Stack</h3>
           <ul>
             <li><strong>Engine:</strong> Unity (C# Expert)</li>
             <li><strong>Design:</strong> Figma, Photoshop</li>
+            <li><strong>Video:</strong> Filmcraft, CapCut, DaVinci Resolve</li>
             <li><strong>Systems:</strong> Data Structures, Cybersecurity</li>
           </ul>
         </motion.div>

@@ -44,6 +44,7 @@ const Chatbot = () => {
     skills: [
       { text: 'Unity & C# 🎮', action: 'skill_unity', xp: 8 },
       { text: 'Design Stack 🎨', action: 'skill_design', xp: 8 },
+      { text: 'Video Editing 🎬', action: 'skill_video', xp: 8 },
       { text: 'Technical Art 📦', action: 'skill_techart', xp: 8 },
       { text: '🏠 Back to Main', action: 'back_main', xp: 2 }
     ],
@@ -155,6 +156,9 @@ const Chatbot = () => {
         break;
       case 'skill_design':
         replyText = "🎨 Design Expertise: Highly proficient in Figma for wireframing/mockups, and Adobe Photoshop for digital art/UI assets.";
+        break;
+      case 'skill_video':
+        replyText = "🎬 Video Editing Services: Offering client video editing for reels, commercials, and trailers using Filmcraft, CapCut, and DaVinci Resolve (cuts, motion captions, color grading, and sound design). Check the Video Edits Showcase section!";
         break;
       case 'skill_techart':
         replyText = "📦 Technical Art: Experienced in Low-poly 3D modeling, integrating animation rigs, and designing responsive gamified HUD interfaces.";
@@ -297,9 +301,14 @@ const Chatbot = () => {
       );
     }
 
-    // 4. Skills & Tech
+    // 4. Video Editing
+    if (text.includes('video') || text.includes('edit') || text.includes('filmcraft') || text.includes('capcut') || text.includes('davinci') || text.includes('resolve') || text.includes('reel')) {
+      return "🎬 Ashiq offers client video editing services using Filmcraft, CapCut, and DaVinci Resolve—covering commercial reels, short-form edits, gaming montages, and cinematic color grading. Scroll to the Video Edits Showcase section to inspect styles!";
+    }
+
+    // 5. Skills & Tech
     if (text.includes('skill') || text.includes('expert') || text.includes('unity') || text.includes('c#') || text.includes('design') || text.includes('figma') || text.includes('photoshop') || text.includes('shader') || text.includes('art')) {
-      return "🛠️ Ashiq's technical expertise: Unity Gameplay Systems, advanced C# scripting, Cinemachine camera dynamics, Timeline cinematics, Figma mockups, and Adobe Photoshop designs. Use the 'Skills & Tech' option below to explore details!";
+      return "🛠️ Ashiq's technical expertise: Unity Gameplay Systems, C# scripting, Cinemachine & Timeline, Figma & Photoshop, plus Video Editing (Filmcraft, CapCut, DaVinci Resolve). Use the 'Skills & Tech' option below to explore details!";
     }
 
     // 5. About / Identity

@@ -6,7 +6,11 @@ const skills = [
   "Adobe Photoshop",
   "Unity",
   "Game Mechanics",
-  "C#"
+  "C#",
+  "Video Editing",
+  "Filmcraft",
+  "CapCut",
+  "DaVinci Resolve"
 ];
 
 const Skills = () => {

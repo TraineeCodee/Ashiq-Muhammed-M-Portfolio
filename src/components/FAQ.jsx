@@ -4,11 +4,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 const faqs = [
   {
     question: "What services do you specialize in?",
-    answer: "I specialize in Unity Game Development, UI/UX Design, Graphic Design, and creating modern, high-performance interactive experiences tailored to your needs."
+    answer: "I specialize in Unity Game Development, UI/UX Design, Graphic Design, and Client Video Editing—creating high-performance interactive experiences, trailers, reels, and commercial edits tailored to your needs."
   },
   {
     question: "What tools do you primarily use?",
-    answer: "For development, I primarily use Unity and C#. For design, I leverage Figma, Adobe Photoshop, and Illustrator to craft the perfect user experience."
+    answer: "For development, I primarily use Unity and C#. For design, I leverage Figma, Adobe Photoshop, and Illustrator. For video editing and post-production, I use Filmcraft, CapCut, and DaVinci Resolve."
   },
   {
     question: "How long does a typical project take?",
