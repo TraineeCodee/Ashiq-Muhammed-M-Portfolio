@@ -113,7 +113,7 @@ function App() {
         style={{
           position: 'fixed',
           top: 0, left: 0, width: '100vw', height: '100vh',
-          background: 'radial-gradient(circle at center, #12121c 0%, #030305 100%)',
+          background: 'radial-gradient(circle at center, #0F172A 0%, #070B14 100%)',
           zIndex: 9999,
           display: 'flex',
           flexDirection: 'column',
@@ -124,19 +124,19 @@ function App() {
           overflow: 'hidden'
         }}
       >
-        {/* Ambient Drifting Blurs (Cyber Arcade Vibes) */}
+        {/* Ambient Drifting Blurs (Market Terminal Vibes) */}
         <motion.div 
           animate={{ x: [-60, 60, -60], y: [-30, 30, -30] }}
           transition={{ repeat: Infinity, duration: 12, ease: 'easeInOut' }}
-          style={{ position: 'absolute', width: '380px', height: '380px', borderRadius: '50%', background: 'rgba(0, 255, 255, 0.05)', filter: 'blur(90px)', top: '10%', left: '10%', pointerEvents: 'none', zIndex: 1 }}
+          style={{ position: 'absolute', width: '380px', height: '380px', borderRadius: '50%', background: 'rgba(var(--accent-primary-rgb), 0.06)', filter: 'blur(90px)', top: '10%', left: '10%', pointerEvents: 'none', zIndex: 1 }}
         />
         <motion.div 
           animate={{ x: [60, -60, 60], y: [30, -30, 30] }}
           transition={{ repeat: Infinity, duration: 15, ease: 'easeInOut' }}
-          style={{ position: 'absolute', width: '380px', height: '380px', borderRadius: '50%', background: 'rgba(255, 0, 255, 0.05)', filter: 'blur(90px)', bottom: '10%', right: '10%', pointerEvents: 'none', zIndex: 1 }}
+          style={{ position: 'absolute', width: '380px', height: '380px', borderRadius: '50%', background: 'rgba(var(--accent-secondary-rgb), 0.06)', filter: 'blur(90px)', bottom: '10%', right: '10%', pointerEvents: 'none', zIndex: 1 }}
         />
 
-        {/* Scrolling Grid Background (Tron/Cyberpunk aesthetics) */}
+        {/* Scrolling Grid Background */}
         <motion.div 
           animate={{ backgroundPositionY: ['0px', '40px'] }}
           transition={{ repeat: Infinity, duration: 1.8, ease: 'linear' }}
@@ -144,8 +144,8 @@ function App() {
             position: 'absolute',
             inset: 0,
             backgroundImage: `
-              linear-gradient(rgba(0, 255, 255, 0.02) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(0, 255, 255, 0.02) 1px, transparent 1px)
+              linear-gradient(rgba(var(--accent-primary-rgb), 0.03) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(var(--accent-primary-rgb), 0.03) 1px, transparent 1px)
             `,
             backgroundSize: '40px 40px',
             zIndex: 1,
@@ -184,20 +184,20 @@ function App() {
                 top: `${coin.y}%`,
                 width: '46px',
                 height: '46px',
-                background: 'rgba(255, 215, 0, 0.12)',
-                border: '2px solid #FFD700',
+                background: 'rgba(var(--accent-gold-rgb), 0.14)',
+                border: '2px solid var(--accent-gold)',
                 borderRadius: '50%',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 cursor: 'none',
-                boxShadow: '0 0 15px rgba(255, 215, 0, 0.3)',
+                boxShadow: '0 0 15px rgba(var(--accent-gold-rgb), 0.3)',
                 zIndex: 10000,
                 pointerEvents: 'auto'
               }}
             >
               {/* Inner pixel gold star */}
-              <svg width="20" height="20" viewBox="0 0 9 9" fill="#FFD700">
+              <svg width="20" height="20" viewBox="0 0 9 9" fill="#FBBF24">
                 <rect x="4" y="1" width="1" height="1" />
                 <rect x="3" y="2" width="3" height="1" />
                 <rect x="2" y="3" width="5" height="1" />
@@ -216,10 +216,10 @@ function App() {
             animate={{ opacity: 1 }}
             style={{ 
               fontSize: 'clamp(0.9rem, 2.5vw, 1.2rem)', 
-              color: '#00FFFF', 
+              color: 'var(--accent-primary)', 
               fontFamily: 'Space Grotesk', 
               letterSpacing: '4px',
-              textShadow: '0 0 15px rgba(0, 255, 255, 0.4)',
+              textShadow: '0 0 15px rgba(var(--accent-primary-rgb), 0.4)',
               textAlign: 'center',
               textTransform: 'uppercase',
               fontWeight: 700
@@ -228,7 +228,7 @@ function App() {
             {getLoadingText(progress)}
           </motion.div>
 
-          <div style={{ color: '#fff', fontSize: '2rem', fontWeight: 800, fontFamily: 'Space Grotesk' }}>
+          <div style={{ color: 'var(--text-primary)', fontSize: '2rem', fontWeight: 800, fontFamily: 'Space Grotesk' }}>
             {progress}%
           </div>
 
@@ -247,7 +247,7 @@ function App() {
               animate={{ y: [0, -6, 0] }}
               transition={{ repeat: Infinity, duration: 0.5, ease: 'easeInOut' }}
             >
-              <svg width="24" height="18" viewBox="0 0 11 8" fill="#00FFFF" style={{ filter: 'drop-shadow(0 0 6px rgba(0, 255, 255, 0.8))' }}>
+              <svg width="24" height="18" viewBox="0 0 11 8" fill="#10B981" style={{ filter: 'drop-shadow(0 0 6px rgba(16, 185, 129, 0.75))' }}>
                 <rect x="2" y="0" width="1" height="1" />
                 <rect x="8" y="0" width="1" height="1" />
                 <rect x="3" y="1" width="1" height="1" />
@@ -270,12 +270,12 @@ function App() {
             </motion.div>
 
             {/* Retro LED Block Progress Bar */}
-            <div style={{ width: '100%', height: '14px', background: 'rgba(255,255,255,0.03)', border: '2px solid rgba(0,255,255,0.2)', padding: '2px', display: 'flex', alignItems: 'center' }}>
+            <div style={{ width: '100%', height: '14px', background: 'rgba(148, 163, 184, 0.06)', border: '2px solid rgba(var(--accent-primary-rgb), 0.25)', padding: '2px', display: 'flex', alignItems: 'center' }}>
               <div 
                 style={{ 
                   width: `${progress}%`, 
                   height: '100%', 
-                  backgroundImage: `repeating-linear-gradient(90deg, transparent, transparent 6px, #050505 6px, #050505 8px), linear-gradient(to right, #00FFFF, #FF00FF)`,
+                  backgroundImage: `repeating-linear-gradient(90deg, transparent, transparent 6px, #070B14 6px, #070B14 8px), linear-gradient(to right, #10B981, #38BDF8)`,
                   transition: 'width 0.15s ease-out' 
                 }} 
               />
@@ -290,20 +290,20 @@ function App() {
               transition={{ repeat: Infinity, duration: 2 }}
               style={{ 
                 fontSize: '0.75rem', 
-                color: '#FFD700', 
+                color: 'var(--accent-gold)', 
                 fontFamily: 'Space Grotesk', 
                 letterSpacing: '1.5px', 
                 textAlign: 'center',
                 textTransform: 'uppercase',
                 fontWeight: 600,
                 marginTop: '1rem',
-                textShadow: '0 0 8px rgba(255, 215, 0, 0.3)'
+                textShadow: '0 0 8px rgba(var(--accent-gold-rgb), 0.3)'
               }}
             >
               🪙 Click floating pixel coins to boost speed & claim XP!
             </motion.div>
           ) : (
-            <div style={{ fontSize: '0.8rem', color: '#00FFFF', fontFamily: 'Space Grotesk', fontWeight: 600, letterSpacing: '1px', marginTop: '1rem' }}>
+            <div style={{ fontSize: '0.8rem', color: 'var(--accent-primary)', fontFamily: 'Space Grotesk', fontWeight: 600, letterSpacing: '1px', marginTop: '1rem' }}>
               Quest Complete! {coinsCollected} Coins Secured.
             </div>
           )}
@@ -323,16 +323,16 @@ function App() {
               setIsStarted(true);
             }}
             style={{
-              background: 'rgba(0, 255, 255, 0.1)',
-              border: '1px solid #00FFFF',
+              background: 'rgba(var(--accent-primary-rgb), 0.12)',
+              border: '1px solid var(--accent-primary)',
               borderRadius: '50px',
-              color: '#00FFFF',
+              color: 'var(--accent-primary)',
               padding: '0.8rem 2.2rem',
               fontSize: '1.1rem',
               fontWeight: 700,
               fontFamily: 'Space Grotesk',
               letterSpacing: '2px',
-              boxShadow: '0 0 25px rgba(0, 255, 255, 0.25)',
+              boxShadow: '0 0 25px rgba(var(--accent-primary-rgb), 0.25)',
               textTransform: 'uppercase',
               pointerEvents: 'auto',
               cursor: 'none'
@@ -377,24 +377,24 @@ function App() {
             <h2 style={{ fontSize: '3rem', marginBottom: '3rem' }}>Drifting Contact Terminal</h2>
             
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', justifyContent: 'center' }}>
-              <a href="mailto:ashiq3107u@gmail.com" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(0, 255, 255, 0.1)', borderRadius: '50px', border: '1px solid rgba(255,255,255,0.1)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
+              <a href="mailto:ashiq3107u@gmail.com" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(var(--accent-primary-rgb), 0.1)', borderRadius: '50px', border: '1px solid rgba(var(--accent-primary-rgb), 0.28)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
                 <Mail /> ashiq3107u@gmail.com
               </a>
-              <a href="tel:+916235891584" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(255, 0, 255, 0.1)', borderRadius: '50px', border: '1px solid rgba(255,255,255,0.1)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
+              <a href="tel:+916235891584" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(var(--accent-secondary-rgb), 0.1)', borderRadius: '50px', border: '1px solid rgba(var(--accent-secondary-rgb), 0.28)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
                 <Phone /> +91 6235891584
               </a>
-              <a href="https://linkedin.com/in/ashiq-muhammed-m-" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(0, 255, 255, 0.1)', borderRadius: '50px', border: '1px solid rgba(255,255,255,0.1)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
+              <a href="https://linkedin.com/in/ashiq-muhammed-m-" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(var(--accent-primary-rgb), 0.1)', borderRadius: '50px', border: '1px solid rgba(var(--accent-primary-rgb), 0.28)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
                 <AtSign /> LinkedIn
               </a>
-              <a href="https://github.com/TraineeCodee" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(255, 0, 255, 0.1)', borderRadius: '50px', border: '1px solid rgba(255,255,255,0.1)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
+              <a href="https://github.com/TraineeCodee" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(var(--accent-secondary-rgb), 0.1)', borderRadius: '50px', border: '1px solid rgba(var(--accent-secondary-rgb), 0.28)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
                 <Code /> GitHub
               </a>
-              <a href="https://wa.me/916235891584" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(0, 255, 255, 0.1)', borderRadius: '50px', border: '1px solid rgba(255,255,255,0.1)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
+              <a href="https://wa.me/916235891584" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '1rem', padding: '1rem 2rem', background: 'rgba(var(--accent-primary-rgb), 0.1)', borderRadius: '50px', border: '1px solid rgba(var(--accent-primary-rgb), 0.28)', transition: 'all 0.3s', fontSize: '1.2rem' }}>
                 <MessageCircle /> WhatsApp
               </a>
             </div>
             
-            <div style={{ marginTop: '4rem', paddingTop: '2rem', borderTop: '1px solid rgba(255, 255, 255, 0.1)', color: '#a0a0a0', fontSize: '1rem' }}>
+            <div style={{ marginTop: '4rem', paddingTop: '2rem', borderTop: '1px solid var(--glass-border)', color: 'var(--text-secondary)', fontSize: '1rem' }}>
               &copy; {new Date().getFullYear()} Ashiq Muhammed M. All Rights Reserved.
             </div>
           </div>

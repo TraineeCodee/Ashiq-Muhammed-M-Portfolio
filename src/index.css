@@ -1,13 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;700&display=swap');
 
 :root {
-  --bg-color: #050505;
-  --text-primary: #ffffff;
-  --text-secondary: #a0a0a0;
-  --cyan: #00FFFF;
-  --magenta: #FF00FF;
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --glass-border: rgba(255, 255, 255, 0.08);
+  --bg-color: #070B14;
+  --surface-color: #0B1120;
+  --surface-elevated: #0F172A;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #CBD5E1;
+  --accent-primary: #10B981;
+  --accent-primary-rgb: 16, 185, 129;
+  --accent-secondary: #38BDF8;
+  --accent-secondary-rgb: 56, 189, 248;
+  --accent-gold: #FBBF24;
+  --accent-gold-rgb: 251, 191, 36;
+  --glass-bg: rgba(15, 23, 42, 0.55);
+  --glass-border: rgba(148, 163, 184, 0.16);
 }
 
 * {
@@ -63,7 +70,7 @@ button {
 .blob-cyan {
   width: 40vw;
   height: 40vw;
-  background-color: var(--cyan);
+  background-color: var(--accent-primary);
   top: -10%;
   left: -10%;
 }
@@ -71,7 +78,7 @@ button {
 .blob-magenta {
   width: 30vw;
   height: 30vw;
-  background-color: var(--magenta);
+  background-color: var(--accent-secondary);
   bottom: -10%;
   right: -10%;
   animation-delay: -10s;
@@ -140,15 +147,15 @@ button {
     left: 1rem;
     width: calc(100vw - 2rem) !important;
     height: 420px !important; /* More compact for mobile screen height */
-    background: #09090f !important; /* Solid dark background to prevent bleed-through */
-    border: 1px solid rgba(0, 255, 255, 0.4) !important;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8) !important;
+    background: var(--surface-color) !important; /* Solid dark background to prevent bleed-through */
+    border: 1px solid rgba(var(--accent-primary-rgb), 0.4) !important;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.85) !important;
   }
 
   /* Make header distinct and opaque */
   .chatbot-header {
-    background: rgba(0, 255, 255, 0.12) !important;
-    border-bottom: 1px solid rgba(0, 255, 255, 0.25) !important;
+    background: rgba(var(--accent-primary-rgb), 0.12) !important;
+    border-bottom: 1px solid rgba(var(--accent-primary-rgb), 0.25) !important;
     padding: 0.8rem 1rem !important; /* More compact header padding */
   }
 
@@ -167,7 +174,7 @@ button {
 
   /* Solid dark background behind messages */
   .chatbot-messages-container {
-    background: #050507 !important;
+    background: var(--bg-color) !important;
     padding: 0.9rem !important; /* Compact bubble space */
     gap: 0.7rem !important; /* Less vertical distance */
   }
@@ -180,31 +187,31 @@ button {
   }
 
   .chat-bubble-bot {
-    background: rgba(255, 255, 255, 0.08) !important;
-    border: 1px solid rgba(255, 255, 255, 0.18) !important;
-    color: #ffffff !important; /* Pure white text for reading ease */
+    background: rgba(148, 163, 184, 0.1) !important;
+    border: 1px solid rgba(148, 163, 184, 0.22) !important;
+    color: var(--text-primary) !important; /* High-contrast light text for reading ease */
     border-radius: 12px 12px 12px 2px !important; /* Proportional border-radius */
   }
 
   .chat-bubble-user {
-    background: rgba(0, 255, 255, 0.22) !important;
-    border: 1px solid rgba(0, 255, 255, 0.5) !important;
-    color: #ffffff !important;
+    background: rgba(var(--accent-primary-rgb), 0.2) !important;
+    border: 1px solid rgba(var(--accent-primary-rgb), 0.5) !important;
+    color: var(--text-primary) !important;
     border-radius: 12px 12px 2px 12px !important;
   }
 
   /* RPG dialogue choices */
   .chatbot-chips-container {
-    background: #09090f !important;
-    border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+    background: var(--surface-color) !important;
+    border-top: 1px solid var(--glass-border) !important;
     padding: 0.4rem 0.8rem !important; /* Compact chips area */
     gap: 0.35rem !important;
   }
 
   .chatbot-chip {
-    background: rgba(0, 255, 255, 0.06) !important;
-    border: 1px solid rgba(0, 255, 255, 0.25) !important;
-    color: #00FFFF !important; /* Clear cyan text */
+    background: rgba(var(--accent-primary-rgb), 0.08) !important;
+    border: 1px solid rgba(var(--accent-primary-rgb), 0.3) !important;
+    color: var(--accent-primary) !important; /* Clear emerald accent text */
     padding: 0.35rem 0.75rem !important; /* Compact buttons */
     font-size: 0.72rem !important;
     font-weight: 500 !important;
@@ -212,8 +219,8 @@ button {
 
   /* Input bar container */
   .chatbot-input-form {
-    background: #09090f !important;
-    border-top: 1px solid rgba(0, 255, 255, 0.25) !important;
+    background: var(--surface-color) !important;
+    border-top: 1px solid rgba(var(--accent-primary-rgb), 0.25) !important;
     padding: 0.8rem !important; /* Compact input box padding */
     gap: 0.5rem !important;
   }
@@ -246,7 +253,7 @@ button {
 
 .showcase-title {
   font-size: 3rem;
-  color: #ffffff;
+  color: var(--text-primary);
   letter-spacing: -1px;
 }
 
@@ -279,13 +286,13 @@ button {
 }
 
 .showcase-card p {
-  color: #a0a0a0;
+  color: var(--text-secondary);
   font-size: 1.2rem;
   line-height: 1.6;
 }
 
 .showcase-card ul {
-  color: #a0a0a0;
+  color: var(--text-secondary);
   font-size: 1.2rem;
   line-height: 1.8;
   list-style: none;
@@ -383,6 +390,43 @@ button {
   .experience-location,
   .experience-skills {
     font-size: 0.82rem !important;
+  }
+}
+
+/* ATS-friendly Print Stylesheet */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0F172A !important;
+    cursor: auto !important;
+  }
+
+  .ambient-background,
+  .nav-container,
+  .chatbot-trigger-container,
+  .chatbot-panel {
+    display: none !important;
+  }
+
+  .glass {
+    background: #ffffff !important;
+    border: 1px solid #CBD5E1 !important;
+    color: #0F172A !important;
+    backdrop-filter: none !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #0F172A !important;
+    -webkit-text-fill-color: #0F172A !important;
+  }
+
+  p, li, span {
+    color: #334155 !important;
+  }
+
+  a {
+    color: #047857 !important;
+    text-decoration: underline !important;
   }
 }
 
